@@ -5,10 +5,9 @@
 ## Chức năng
 - Quản lý vị trí và thông tin 236 nhà máy điện Việt Nam (thủy điện, nhiệt điện, điện mặt trời, điện gió...)
 - Chuyển hệ tọa độ từ WGS84 sang VN-2000 / UTM 48N để tính khoảng cách và diện tích theo mét
-- Thiết kế CSDL gồm 3 bảng (đạt dạng chuẩn 3NF)
+- Thiết kế CSDL gồm 3 bảng liên kết bằng khóa
 - Phân tích không gian: nhà máy thuộc tỉnh nào, các tỉnh giáp ranh, hành lang 20 km quanh đường dây 500kV
 - Thống kê công suất theo tỉnh và theo loại năng lượng
-- Chuyển sang raster, nén bằng mã Run-length
 - Bản đồ web tương tác, xuất file GeoJSON/Shapefile mở được trong QGIS
 
 ## Cấu trúc thư mục
@@ -20,6 +19,7 @@ gis/
 │   ├── Provinces.geojson      Ranh giới 34 tỉnh/thành (sau sáp nhập 2025)
 │   └── nha_may_dien_vn.csv    Danh sách nhà máy điện
 └── output/                Kết quả (tạo ra khi chạy notebook)
+    ├── hinh/                      Hình minh chứng (Hình 1 – Hình 7) dùng cho báo cáo
     ├── ban_do_nha_may_dien.html   Bản đồ web tương tác
     ├── nha_may_dien.geojson / .shp
     ├── tinh_cong_suat.geojson
