@@ -8,7 +8,7 @@
 - Thiết kế CSDL gồm 3 bảng liên kết bằng khóa
 - Phân tích không gian: nhà máy thuộc tỉnh nào, các tỉnh giáp ranh, hành lang 20 km quanh đường dây 500kV
 - Thống kê công suất theo tỉnh và theo loại năng lượng
-- Bản đồ web tương tác, xuất file GeoJSON/Shapefile mở được trong QGIS
+- Bản đồ web tương tác, xuất file GeoJSON mở được trong QGIS
 
 ## Cấu trúc thư mục
 ```
@@ -21,7 +21,7 @@ gis/
 └── output/                Kết quả (tạo ra khi chạy notebook)
     ├── hinh/                      Hình minh chứng (Hình 1 – Hình 7) dùng cho báo cáo
     ├── ban_do_nha_may_dien.html   Bản đồ web tương tác
-    ├── nha_may_dien.geojson / .shp
+    ├── nha_may_dien.geojson
     ├── tinh_cong_suat.geojson
     └── duong_day_500kv.geojson
 ```
@@ -36,7 +36,7 @@ gis/
 4. Mở `output/ban_do_nha_may_dien.html` bằng trình duyệt để xem bản đồ
 
 ## Mở trong QGIS
-Layer → Add Layer → Add Vector Layer → chọn các file `.geojson` hoặc `.shp` trong thư mục `output/`.
+Layer → Add Layer → Add Vector Layer → chọn các file `.geojson` trong thư mục `output/`.
 
 ## Công nghệ
 Python, GeoPandas, Shapely, PyProj, Matplotlib, Folium, QGIS
